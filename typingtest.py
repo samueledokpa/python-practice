@@ -62,7 +62,7 @@ character_generation()
 
 
 timer()
-##count()
-##first_name()
-##last_name()
+count()
+first_name()
+last_name()
 
